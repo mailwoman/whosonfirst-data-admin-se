@@ -29,6 +29,12 @@
     "lbl:bbox":"17.51032,62.22175,17.55032,62.26175",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8573164531725: \"13e1c4ad-9707-4086-901b-45767b326199\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8030500
+        "gn:id":8030500,
+        "ovtr:id":"13e1c4ad-9707-4086-901b-45767b326199"
     },
     "wof:country":"SE",
     "wof:geomhash":"d58820fa23f1db56fb88ac6ff3eebe0d",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1310658163,
-    "wof:lastmodified":1566641866,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bjoerkvik",
     "wof:parent_id":1125409973,
     "wof:placetype":"locality",

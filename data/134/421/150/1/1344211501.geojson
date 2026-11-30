@@ -27,6 +27,12 @@
     "lbl:bbox":"17.66333,59.24667,17.70333,59.28667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8054394071517: \"6ea85e9d-eb8e-439c-a31c-93ef0bb57230\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2693483
+        "gn:id":2693483,
+        "ovtr:id":"6ea85e9d-eb8e-439c-a31c-93ef0bb57230"
     },
     "wof:country":"SE",
     "wof:geomhash":"c3fa5075ea92c0dde23cf38c9d9048c3",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1344211501,
-    "wof:lastmodified":1566640479,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lunudden",
     "wof:parent_id":1159307543,
     "wof:placetype":"locality",

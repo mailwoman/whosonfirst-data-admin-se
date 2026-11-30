@@ -27,6 +27,12 @@
     "lbl:bbox":"12.14667,58.16333,12.18667,58.20333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8952547775179: \"d71b9fb0-801b-4196-ac28-57b402eed774\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2707723
+        "gn:id":2707723,
+        "ovtr:id":"d71b9fb0-801b-4196-ac28-57b402eed774"
     },
     "wof:country":"SE",
     "wof:geomhash":"5ddb89bcacee1c0591ac25c341aff158",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1310651479,
-    "wof:lastmodified":1566641872,
+    "wof:lastmodified":1796066469,
     "wof:name":"Harklatten",
     "wof:parent_id":1159305659,
     "wof:placetype":"locality",

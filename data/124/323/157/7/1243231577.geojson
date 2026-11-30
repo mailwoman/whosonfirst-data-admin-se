@@ -29,6 +29,12 @@
     "lbl:bbox":"17.16116,62.30273,17.20116,62.34273",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8893967466298: \"552c8b1f-0ba7-4d64-8711-78bfbc697ecb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11467745
+        "gn:id":11467745,
+        "ovtr:id":"552c8b1f-0ba7-4d64-8711-78bfbc697ecb"
     },
     "wof:country":"SE",
     "wof:geomhash":"75b0c56bbc205f44af46d0ca56eb3993",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1243231577,
-    "wof:lastmodified":1566643511,
+    "wof:lastmodified":1796066469,
     "wof:name":"Svanaeng",
     "wof:parent_id":1125325993,
     "wof:placetype":"locality",

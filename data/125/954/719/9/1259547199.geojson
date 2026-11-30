@@ -27,6 +27,12 @@
     "lbl:bbox":"15.91333,58.04667,15.95333,58.08667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8499130568918: \"f048416d-318d-4376-ab42-f23580f5fa5d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2686952
+        "gn:id":2686952,
+        "ovtr:id":"f048416d-318d-4376-ab42-f23580f5fa5d"
     },
     "wof:country":"SE",
     "wof:geomhash":"d4624a94cea45e11c0b1d2fdc87f1140",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1259547199,
-    "wof:lastmodified":1566643741,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ommelsbo",
     "wof:parent_id":1125277681,
     "wof:placetype":"locality",

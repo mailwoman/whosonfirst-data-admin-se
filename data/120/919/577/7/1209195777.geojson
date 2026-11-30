@@ -27,6 +27,12 @@
     "lbl:bbox":"15.04667,58.41333,15.08667,58.45333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8286469737631: \"564efdf5-552d-41e0-bfc9-f762a838fd0c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2689875
+        "gn:id":2689875,
+        "ovtr:id":"564efdf5-552d-41e0-bfc9-f762a838fd0c"
     },
     "wof:country":"SE",
     "wof:geomhash":"4fb7d84d1c1e3725aa98e05b2c5d1bd2",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1209195777,
-    "wof:lastmodified":1566641563,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nedre Gotala",
     "wof:parent_id":85633789,
     "wof:placetype":"locality",

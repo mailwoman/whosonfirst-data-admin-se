@@ -27,6 +27,12 @@
     "lbl:bbox":"12.66333,59.96333,12.70333,60.00333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8801624345558: \"460ec5b5-4026-4926-b375-04f75e08bc3b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2672384
+        "gn:id":2672384,
+        "ovtr:id":"460ec5b5-4026-4926-b375-04f75e08bc3b"
     },
     "wof:country":"SE",
     "wof:geomhash":"b68c7a0142749e305e372f0135b1f8d1",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1293547783,
-    "wof:lastmodified":1566640700,
+    "wof:lastmodified":1796066469,
     "wof:name":"Stora Tenhojden",
     "wof:parent_id":1125423299,
     "wof:placetype":"locality",

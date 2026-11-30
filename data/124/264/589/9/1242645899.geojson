@@ -27,6 +27,12 @@
     "lbl:bbox":"14.23,59.78,14.27,59.82",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8414547757422: \"2997c8f6-01b8-4357-b1e5-2a4ca18f4a96\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2704870
+        "gn:id":2704870,
+        "ovtr:id":"2997c8f6-01b8-4357-b1e5-2a4ca18f4a96"
     },
     "wof:country":"SE",
     "wof:geomhash":"45b01428b114cb875ac43ea3ef5c914f",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1242645899,
-    "wof:lastmodified":1566643678,
+    "wof:lastmodified":1796066469,
     "wof:name":"Horrsjon",
     "wof:parent_id":1125394611,
     "wof:placetype":"locality",

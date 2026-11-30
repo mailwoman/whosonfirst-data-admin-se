@@ -27,6 +27,12 @@
     "lbl:bbox":"11.51306,58.18,11.55306,58.22",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8762829573977: \"5a16f536-6908-4dba-a35f-7b0311fc2304\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2719917
+        "gn:id":2719917,
+        "ovtr:id":"5a16f536-6908-4dba-a35f-7b0311fc2304"
     },
     "wof:country":"SE",
     "wof:geomhash":"6416e61a99699567a80ebaf7d07aee8c",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1309952989,
-    "wof:lastmodified":1566642318,
+    "wof:lastmodified":1796066469,
     "wof:name":"Brandala",
     "wof:parent_id":1125412433,
     "wof:placetype":"locality",

@@ -16,6 +16,13 @@
     "lbl:longitude":13.029953,
     "lbl:max_zoom":13.0,
     "lbl:min_zoom":8.0,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 2692969: \"Malm\u00f6\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/2692969"
+        }
+    ],
     "mps:latitude":55.59438,
     "mps:longitude":13.029953,
     "mz:hierarchy_label":1,
@@ -580,7 +587,7 @@
         "dbp:id":"Malmo",
         "fb:id":"en.malmo",
         "fct:id":"06d47f94-8f76-11e1-848f-cfd5bf3ef515",
-        "gn:id":2692958,
+        "gn:id":2692969,
         "gp:id":898093,
         "loc:id":"n79110167",
         "nyt:id":"N38395718310308503251",
@@ -610,7 +617,7 @@
     "wof:lang":[
         "swe"
     ],
-    "wof:lastmodified":1690863007,
+    "wof:lastmodified":1796066469,
     "wof:name":"Malm\u00f6",
     "wof:parent_id":1159305753,
     "wof:placetype":"locality",

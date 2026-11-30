@@ -27,6 +27,12 @@
     "lbl:bbox":"17.08,60.29667,17.12,60.33667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8885025669649: \"40a1f197-696a-4412-b8bc-8e02afad3700\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2679439
+        "gn:id":2679439,
+        "ovtr:id":"40a1f197-696a-4412-b8bc-8e02afad3700"
     },
     "wof:country":"SE",
     "wof:geomhash":"ea54e69feaf3d53ac06907eaa46c2e92",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1243455159,
-    "wof:lastmodified":1566643709,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sevalbo",
     "wof:parent_id":1125382099,
     "wof:placetype":"locality",

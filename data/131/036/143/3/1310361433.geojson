@@ -28,6 +28,12 @@
     "lbl:bbox":"20.49667,64.28,20.53667,64.32",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8543510052095: \"6295a63c-3037-4125-ad77-dacd050bdabd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":602596
+        "gn:id":602596,
+        "ovtr:id":"6295a63c-3037-4125-ad77-dacd050bdabd"
     },
     "wof:country":"SE",
     "wof:geomhash":"92ae2ef51e64a8225d97742bfacb440d",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1310361433,
-    "wof:lastmodified":1566641899,
+    "wof:lastmodified":1796066469,
     "wof:name":"Storrodjningsberget",
     "wof:parent_id":1125417053,
     "wof:placetype":"locality",

@@ -29,6 +29,12 @@
     "lbl:bbox":"16.84667,63.08,16.88667,63.12",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8670502566057: \"69961627-35d0-45c8-b7fc-08cbb5f65424\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2688356
+        "gn:id":2688356,
+        "ovtr:id":"69961627-35d0-45c8-b7fc-08cbb5f65424"
     },
     "wof:country":"SE",
     "wof:geomhash":"33287ef030c68029eefd7b3904119603",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1326697989,
-    "wof:lastmodified":1566639980,
+    "wof:lastmodified":1796066469,
     "wof:name":"Norrledinge",
     "wof:parent_id":1125423321,
     "wof:placetype":"locality",

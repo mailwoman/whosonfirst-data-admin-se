@@ -28,6 +28,12 @@
     "lbl:bbox":"13.71333,57.39667,13.75333,57.43667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8570230760564: \"ca27ef81-05fb-402e-9e25-622dd6b23a72\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2701868
+        "gn:id":2701868,
+        "ovtr:id":"ca27ef81-05fb-402e-9e25-622dd6b23a72"
     },
     "wof:country":"SE",
     "wof:geomhash":"5413d72b74d48a25afc9f7ac99844bac",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1225928531,
-    "wof:lastmodified":1566643954,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karingebacka",
     "wof:parent_id":1125325595,
     "wof:placetype":"locality",

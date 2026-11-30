@@ -29,6 +29,12 @@
     "lbl:bbox":"18.30623,62.85791,18.34623,62.89791",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8631722273222: \"45e9c61c-964f-46eb-a2ed-d506da80fe65\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11398322
+        "gn:id":11398322,
+        "ovtr:id":"45e9c61c-964f-46eb-a2ed-d506da80fe65"
     },
     "wof:country":"SE",
     "wof:geomhash":"da29437462b6329e6b88ca0d17ef6f57",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1343719519,
-    "wof:lastmodified":1566640397,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kastaaenget",
     "wof:parent_id":1125373731,
     "wof:placetype":"locality",

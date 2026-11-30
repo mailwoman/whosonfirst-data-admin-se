@@ -27,6 +27,12 @@
     "lbl:bbox":"16.44667,57.94667,16.48667,57.98667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8218839571000: \"a54625c3-7ac4-47dd-8211-2e71668ab1b5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2707441
+        "gn:id":2707441,
+        "ovtr:id":"a54625c3-7ac4-47dd-8211-2e71668ab1b5"
     },
     "wof:country":"SE",
     "wof:geomhash":"7f624b8eb4b21ebd7a4e342ac16cf5ab",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1225840433,
-    "wof:lastmodified":1566644259,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hasselstad",
     "wof:parent_id":1125356419,
     "wof:placetype":"locality",

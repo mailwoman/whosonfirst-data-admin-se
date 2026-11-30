@@ -27,6 +27,12 @@
     "lbl:bbox":"15.73,64.28,15.77,64.32",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8109232777565: \"30a1ccc5-f911-4c8f-9921-9fa5554fd443\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2685845
+        "gn:id":2685845,
+        "ovtr:id":"30a1ccc5-f911-4c8f-9921-9fa5554fd443"
     },
     "wof:country":"SE",
     "wof:geomhash":"6b56ef2072c003909a413cacbefeb837",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1259779139,
-    "wof:lastmodified":1566643797,
+    "wof:lastmodified":1796066469,
     "wof:name":"Oster-Karbacken",
     "wof:parent_id":1125287485,
     "wof:placetype":"locality",

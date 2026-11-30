@@ -27,6 +27,12 @@
     "lbl:bbox":"14.08,62.48,14.12,62.52",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8306374946375: \"50bee2a0-3f6e-42a4-bf9b-13c4a6f8e483\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2672011
+        "gn:id":2672011,
+        "ovtr:id":"50bee2a0-3f6e-42a4-bf9b-13c4a6f8e483"
     },
     "wof:country":"SE",
     "wof:geomhash":"a2cea76c2922c6e945d95a8fdf194b49",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1343655177,
-    "wof:lastmodified":1566640260,
+    "wof:lastmodified":1796066469,
     "wof:name":"Storhagna",
     "wof:parent_id":1125287501,
     "wof:placetype":"locality",

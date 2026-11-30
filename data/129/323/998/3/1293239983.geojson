@@ -27,6 +27,12 @@
     "lbl:bbox":"18.81333,60.01333,18.85333,60.05333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8981308900709: \"b7395758-3dc3-4bd5-9782-44142ce1ac5b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2714357
+        "gn:id":2714357,
+        "ovtr:id":"b7395758-3dc3-4bd5-9782-44142ce1ac5b"
     },
     "wof:country":"SE",
     "wof:geomhash":"da7d0e90afc581c44e82ae765a7e90e1",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1293239983,
-    "wof:lastmodified":1566640787,
+    "wof:lastmodified":1796066469,
     "wof:name":"Flisberget",
     "wof:parent_id":1125382287,
     "wof:placetype":"locality",

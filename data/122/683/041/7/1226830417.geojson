@@ -27,6 +27,12 @@
     "lbl:bbox":"15.46333,58.26333,15.50333,58.30333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8115570700138: \"a9b1b5d5-ef38-422f-9d05-129d1f47f2c4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2727560
+        "gn:id":2727560,
+        "ovtr:id":"a9b1b5d5-ef38-422f-9d05-129d1f47f2c4"
     },
     "wof:country":"SE",
     "wof:geomhash":"de8ceb010f9c6ead9596afcc12675d76",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1226830417,
-    "wof:lastmodified":1566644174,
+    "wof:lastmodified":1796066469,
     "wof:name":"Abysater",
     "wof:parent_id":1125356353,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"16.81333,63.19667,16.85333,63.23667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8455735108352: \"eba5d467-7317-45bf-8b40-ceea62c0ee5c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2706783
+        "gn:id":2706783,
+        "ovtr:id":"eba5d467-7317-45bf-8b40-ceea62c0ee5c"
     },
     "wof:country":"SE",
     "wof:geomhash":"fea27b7f687965485d779ed7c573050c",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1326685341,
-    "wof:lastmodified":1566640020,
+    "wof:lastmodified":1796066469,
     "wof:name":"Helgumsbyn",
     "wof:parent_id":1125423323,
     "wof:placetype":"locality",

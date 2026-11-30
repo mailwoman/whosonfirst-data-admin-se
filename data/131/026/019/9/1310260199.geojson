@@ -27,6 +27,12 @@
     "lbl:bbox":"17.22012,62.33415,17.26012,62.37415",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8523319903062: \"aa44108e-f357-47aa-bd89-ef6f92828bb2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2691896
+        "gn:id":2691896,
+        "ovtr:id":"aa44108e-f357-47aa-bd89-ef6f92828bb2"
     },
     "wof:country":"SE",
     "wof:geomhash":"7d6804ee562d908c53877eb204175ab7",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1310260199,
-    "wof:lastmodified":1566641985,
+    "wof:lastmodified":1796066469,
     "wof:name":"Midskogsbron",
     "wof:parent_id":1125325993,
     "wof:placetype":"locality",

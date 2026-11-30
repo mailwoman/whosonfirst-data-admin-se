@@ -27,6 +27,12 @@
     "lbl:bbox":"16.59667,59.88,16.63667,59.92",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8536466482802: \"c7033923-c331-4998-854f-8018728d6445\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2688369
+        "gn:id":2688369,
+        "ovtr:id":"c7033923-c331-4998-854f-8018728d6445"
     },
     "wof:country":"SE",
     "wof:geomhash":"d5c240121c245318c863b9bbf5de5ff1",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1209983649,
-    "wof:lastmodified":1566641316,
+    "wof:lastmodified":1796066469,
     "wof:name":"Norrkivsta",
     "wof:parent_id":1125363633,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"15.86333,59.51333,15.90333,59.55333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8235925592915: \"e0801bad-401c-4bce-9e44-ad0e1a065e79\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2720665
+        "gn:id":2720665,
+        "ovtr:id":"e0801bad-401c-4bce-9e44-ad0e1a065e79"
     },
     "wof:country":"SE",
     "wof:geomhash":"66ef2829cd0653028e6dc714e632b395",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1242831397,
-    "wof:lastmodified":1566643638,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bollstro",
     "wof:parent_id":1125287061,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"16.29667,57.79667,16.33667,57.83667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8314438143094: \"a31d43b4-1ed9-4a7c-b3a9-cc036314be88\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2726632
+        "gn:id":2726632,
+        "ovtr:id":"a31d43b4-1ed9-4a7c-b3a9-cc036314be88"
     },
     "wof:country":"SE",
     "wof:geomhash":"7ce0a7230a617ee3f4c7f38e53b1f0c4",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1209209051,
-    "wof:lastmodified":1566641523,
+    "wof:lastmodified":1796066469,
     "wof:name":"Almarsrum",
     "wof:parent_id":1125277755,
     "wof:placetype":"locality",

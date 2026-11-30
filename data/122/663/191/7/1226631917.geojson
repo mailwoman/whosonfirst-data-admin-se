@@ -27,6 +27,12 @@
     "lbl:bbox":"13.93,63.16333,13.97,63.20333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8901365479892: \"5e74dc87-cc3a-4156-abc7-51ef9c4d0966\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2708723
+        "gn:id":2708723,
+        "ovtr:id":"5e74dc87-cc3a-4156-abc7-51ef9c4d0966"
     },
     "wof:country":"SE",
     "wof:geomhash":"2c315fa4a97553a2ecdb707ab830cfb0",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1226631917,
-    "wof:lastmodified":1566644193,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hallbrannan",
     "wof:parent_id":1159305701,
     "wof:placetype":"locality",

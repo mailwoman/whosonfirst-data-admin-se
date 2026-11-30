@@ -28,6 +28,12 @@
     "lbl:bbox":"15.54667,56.56333,15.58667,56.60333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8398921202384: \"50d47dc8-67b4-47b3-b31c-2527c440e46b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2676061
+        "gn:id":2676061,
+        "ovtr:id":"50d47dc8-67b4-47b3-b31c-2527c440e46b"
     },
     "wof:country":"SE",
     "wof:geomhash":"76d735d183a50fbaf8514e29e95e25b3",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1226034097,
-    "wof:lastmodified":1566644054,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sodra Brinkabo",
     "wof:parent_id":1125395817,
     "wof:placetype":"locality",

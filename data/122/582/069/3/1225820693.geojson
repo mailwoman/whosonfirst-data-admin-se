@@ -29,6 +29,12 @@
     "lbl:bbox":"16.53651,59.3565,16.57651,59.3965",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8160912051715: \"537f9b3e-462e-45bf-9986-38499b94253b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2725622
+        "gn:id":2725622,
+        "ovtr:id":"537f9b3e-462e-45bf-9986-38499b94253b"
     },
     "wof:country":"SE",
     "wof:geomhash":"79a5f92c942074c608465119fbc9dc19",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1225820693,
-    "wof:lastmodified":1566644250,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hagnesta hill",
     "wof:parent_id":1125421361,
     "wof:placetype":"locality",

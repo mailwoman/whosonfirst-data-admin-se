@@ -27,6 +27,12 @@
     "lbl:bbox":"12.84667,57.51333,12.88667,57.55333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8641837747677: \"396ab6f0-efad-444f-b6a3-b7a09e879662\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2677732
+        "gn:id":2677732,
+        "ovtr:id":"396ab6f0-efad-444f-b6a3-b7a09e879662"
     },
     "wof:country":"SE",
     "wof:geomhash":"b860976318504a506344c06e21eac54c",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1343608689,
-    "wof:lastmodified":1566640466,
+    "wof:lastmodified":1796066469,
     "wof:name":"Skeppared",
     "wof:parent_id":1125287193,
     "wof:placetype":"locality",

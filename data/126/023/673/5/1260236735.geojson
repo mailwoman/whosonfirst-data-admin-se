@@ -27,6 +27,12 @@
     "lbl:bbox":"18.45056,63.36649,18.49056,63.40649",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8051193473820: \"f6ebaa15-a435-4d5c-b721-525193d59adc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2664437
+        "gn:id":2664437,
+        "ovtr:id":"f6ebaa15-a435-4d5c-b721-525193d59adc"
     },
     "wof:country":"SE",
     "wof:geomhash":"5b13ac1613da42f4e0afe75d4ae076a2",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1260236735,
-    "wof:lastmodified":1566641710,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vaesterbacke",
     "wof:parent_id":1125417543,
     "wof:placetype":"locality",

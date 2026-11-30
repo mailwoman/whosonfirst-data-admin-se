@@ -10,10 +10,23 @@
     "geom:latitude":59.32207,
     "geom:longitude":18.07316,
     "gn:id":"",
+    "gn:population":3000,
     "iso:country":"SE",
     "lbl:latitude":59.323208,
     "lbl:longitude":18.071984,
     "lbl:max_zoom":18.0,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 2674672: \"3000\"",
+            "property":"wof:population",
+            "url":"https://www.geonames.org/2674672"
+        },
+        {
+            "citation":"GeoNames row 2674672: \"2674672\tGamla Stan\tGamla Stan\tGamla Stan,Gamla stan,Old Town,Staden,Tukholman vanha kaupunki,Tukholman vanhakaupunki\t59.32627\t18.07251\tP\tPPLX\tSE\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/2674672"
+        }
+    ],
     "mps:latitude":59.323211,
     "mps:longitude":18.072648,
     "mz:hierarchy_label":1,
@@ -184,6 +197,7 @@
         "quattroshapes_pg"
     ],
     "src:lbl_centroid":"mz",
+    "src:population":"geonames",
     "wd:wordcount":2743,
     "wof:belongsto":[
         102191581,
@@ -195,6 +209,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":2674672,
         "gp:id":905687,
         "qs_pg:id":1097774,
         "wd:id":"Q579854"
@@ -219,10 +234,12 @@
     "wof:lang":[
         "swe"
     ],
-    "wof:lastmodified":1690862963,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gamla Stan",
     "wof:parent_id":101752307,
     "wof:placetype":"neighbourhood",
+    "wof:population":3000,
+    "wof:population_rank":4,
     "wof:repo":"whosonfirst-data-admin-se",
     "wof:superseded_by":[],
     "wof:supersedes":[],

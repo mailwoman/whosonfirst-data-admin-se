@@ -27,6 +27,12 @@
     "lbl:bbox":"16.03,61.76333,16.07,61.80333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8731983937754: \"75850c0c-17ce-4d27-8a82-7c555635df37\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2678732
+        "gn:id":2678732,
+        "ovtr:id":"75850c0c-17ce-4d27-8a82-7c555635df37"
     },
     "wof:country":"SE",
     "wof:geomhash":"19dd92d8480c2c382e804ec309ca9a97",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1226348669,
-    "wof:lastmodified":1566644029,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sjovesta",
     "wof:parent_id":1125421381,
     "wof:placetype":"locality",

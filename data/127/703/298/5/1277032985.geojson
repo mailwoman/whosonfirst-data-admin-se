@@ -27,6 +27,12 @@
     "lbl:bbox":"12.76333,60.08,12.80333,60.12",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8848173726716: \"ccf5f744-bd14-4e30-99fc-70c3904e6e3b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2697121
+        "gn:id":2697121,
+        "ovtr:id":"ccf5f744-bd14-4e30-99fc-70c3904e6e3b"
     },
     "wof:country":"SE",
     "wof:geomhash":"4d05eb36fdced28f1fdc87c49966e4a6",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1277032985,
-    "wof:lastmodified":1566641165,
+    "wof:lastmodified":1796066469,
     "wof:name":"Langtjarn",
     "wof:parent_id":1159305891,
     "wof:placetype":"locality",

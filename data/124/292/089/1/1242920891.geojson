@@ -27,6 +27,12 @@
     "lbl:bbox":"13.46333,56.34667,13.50333,56.38667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8753958354006: \"6a6c32a4-eb65-43f6-ab16-2b4b9cd6ee22\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2700916
+        "gn:id":2700916,
+        "ovtr:id":"6a6c32a4-eb65-43f6-ab16-2b4b9cd6ee22"
     },
     "wof:country":"SE",
     "wof:geomhash":"7d21a745c330d64937df08e3e3c928d9",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1242920891,
-    "wof:lastmodified":1566643460,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kilhult",
     "wof:parent_id":1125395805,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"15.09847,58.58495,15.13847,58.62495",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8237019663870: \"935fd2f2-4377-46c3-b8de-d812c190f333\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -37,7 +43,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7521756
+        "gn:id":7521756,
+        "ovtr:id":"935fd2f2-4377-46c3-b8de-d812c190f333"
     },
     "wof:country":"SE",
     "wof:geomhash":"20fbb12147e995d38ae33dd8205cd755",
@@ -48,7 +55,7 @@
         }
     ],
     "wof:id":1209070009,
-    "wof:lastmodified":1566641306,
+    "wof:lastmodified":1796066469,
     "wof:name":"Haerseby",
     "wof:parent_id":85633789,
     "wof:placetype":"locality",

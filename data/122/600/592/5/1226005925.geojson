@@ -28,6 +28,12 @@
     "lbl:bbox":"12.93,58.36333,12.97,58.40333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8010854328864: \"0e2a3403-a6fc-4eeb-883c-f8b315819b1c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2686431
+        "gn:id":2686431,
+        "ovtr:id":"0e2a3403-a6fc-4eeb-883c-f8b315819b1c"
     },
     "wof:country":"SE",
     "wof:geomhash":"6fe3e9c865ec00914d0c3b35d5cc4903",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1226005925,
-    "wof:lastmodified":1566644227,
+    "wof:lastmodified":1796066469,
     "wof:name":"Orreslatt",
     "wof:parent_id":1125326185,
     "wof:placetype":"locality",

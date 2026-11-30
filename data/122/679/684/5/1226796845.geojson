@@ -27,6 +27,12 @@
     "lbl:bbox":"13.61333,55.73,13.65333,55.77",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8863449640616: \"5465d9e4-55da-4338-bad0-3127c8b448e3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":2718896
+        "gn:id":2718896,
+        "ovtr:id":"5465d9e4-55da-4338-bad0-3127c8b448e3"
     },
     "wof:country":"SE",
     "wof:geomhash":"a9a72cf17e8d770617e0fad9a94216b1",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1226796845,
-    "wof:lastmodified":1566644164,
+    "wof:lastmodified":1796066469,
     "wof:name":"Brunslov",
     "wof:parent_id":1159306303,
     "wof:placetype":"locality",
